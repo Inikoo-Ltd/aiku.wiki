@@ -1,6 +1,6 @@
 ## Sections
 * Marketing
   * Product
-    * ProductPricing
+    * [ProductPricing](ProductPricing)
   * ProductCategory
 
