@@ -1,0 +1,1 @@
+Used for represent snapshot of a product when ordered/invoiced for normalisation of transactions 
