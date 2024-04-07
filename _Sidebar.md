@@ -1,6 +1,6 @@
 ## Sections
 * [Market](Market)
   * [Product](Product)
-    * [ProductPricing](ProductPricing)
+    * [ProductOuter](ProductOuter)
   * [ProductCategory](ProductCategory)
 
