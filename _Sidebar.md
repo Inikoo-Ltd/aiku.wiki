@@ -1,5 +1,6 @@
 ## Sections
 * Marketing
- * Product
- * ProductCategory
+  * Product
+    * ProductPricing
+  * ProductCategory
 
