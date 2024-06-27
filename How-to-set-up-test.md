@@ -5,7 +5,8 @@
 
 ## Installing PHP 8.3
 ``* sudo apt update``
-``* sudo apt upgrade``
+
+* sudo apt upgrade``
 ``* sudo apt install software-properties-common``
 ``* sudo add-apt-repository ppa:ondrej/php``
 ``* sudo apt update``
