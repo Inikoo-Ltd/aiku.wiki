@@ -35,9 +35,9 @@
 ### Update `elasticsearch.yml` 📑
 `sudo nano /etc/elasticsearch/elasticsearch.yml`
 ### Change network host to localhost 📑
-`network.host: localhost`
+find `network.host:` and set the value to `localhost`
 ### Change SECURITY AUTO CONFIGURATION 📑
-Set Everything that has a true value into false
+Set everything that has a `true` value into `false`
 ### Start ElasticSearch ⭐
 `sudo service elasticsearch start`
 ### To check if the Elasticsearch works properly 🔍
