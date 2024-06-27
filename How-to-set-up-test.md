@@ -45,7 +45,7 @@ set everything from SECURITY AUTO CONFIGURATION to false
 
 ## Setting Up database 🪣
 ### To Enter Postgresql 🚪
-`psql`
+type `psql` and enter
 ### Queries 📑
 * `CREATE USER user_name WITH PASSWORD 'password';`
 * `create database aiku;`
