@@ -61,6 +61,8 @@ set everything from SECURITY AUTO CONFIGURATION to false
 * `ALTER SCHEMA central OWNER TO user_name;`
 ### To Alter USER to SUPERUSER 📑
 `ALTER USER user_name WITH SUPERUSER`
+### To exit postgresql
+type `\q` and enter
 ### Creating `.pgpass` 📑
 * `nano .pgpass`
 * `*:*:*:*:password` <= type inside .pgpass
