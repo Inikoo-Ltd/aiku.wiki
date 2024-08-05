@@ -1,6 +1,6 @@
 # Step 1: Create a Shopify Partner Account
 
-    Go to the [Shopify Partners](https://partners.shopify.com/) website.
+    Go to the https://partners.shopify.com website.
     Click on "Join" and fill in the required information to create an account.
 
 # Step 2: Create a Shopify Development Store
